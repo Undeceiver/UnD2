@@ -2206,3 +2206,4 @@ Sorceress's Expediency + Standard of heroes -> 3 herald stash	1				100				sor	2	
 Druid's Requital + Standard of heroes -> 3 herald stash	1				100				dru	2	std	Druid's Requital						bps																													bps																													bps																													0
 Assassin's Mark + Standard of heroes -> 3 herald stash	1				100				ass	2	std	Assassin's Mark						bps																													bps																													bps																													0
 Warlock's Bond + Standard of heroes -> 3 herald stash	1				100				war	2	std	Warlock's Bond						bps																													bps																													bps																													0
+Standard of heroes -> 2 pieces of jewelry	1				100					1	std							jwry	98																												jwry	98																												bps																													0
