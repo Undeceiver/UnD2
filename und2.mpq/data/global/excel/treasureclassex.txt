@@ -1135,7 +1135,7 @@ Top Jewelry - Keys			1					0	pk1	1	pk2	1	pk3	1																								0
 Top Jewelry - Pandemonium organs			1					0	dhn	1	bey	1	mbr	1																								0
 Top Jewelry - Special potions			1					0	hpo	1	mpo	1	hpf	1	mpf	1	rps	1																				0
 Unique Top Jewelry			1					0	Top Jewelry - Organs	6	Top Jewelry - Keys	6	Top Jewelry - Pandemonium organs	2	std	1	ci2	10	ci3	5	(Super)Unique Basic Jewelry	3000	Top Jewelry - Special potions	1									2	2	1			0
-Cow Desecrated Top Jewelry			1					300	Top Jewelry - Organs	6	Top Jewelry - Keys	6	Top Jewelry - Pandemonium organs	2	std	1	ci2	10	ci3	5													2	2	1			0
+Cow Desecrated Top Jewelry			1					300	Top Jewelry - Organs	6	Top Jewelry - Keys	6	Top Jewelry - Pandemonium organs	2	std	20	ci2	10	ci3	5													2	2	1			0
 Cow (H) Desecrated			1	300	400	500	600	100	gld	19	Act 5 (H) Equip B	19	Act 5 (H) Junk	19	Act 5 (H) Good	3	Cow Desecrated Top Jewelry	1	Runes 17	1																		0
 Act 1 (H) Champ A Desecrated	36	63	-2					0	Act 1 (H) Champ A	1	Act 3 Terrorize Act Consumable Desecrated 	1																										0
 Act 1 (H) Champ B Desecrated	36	66	-2					0	Act 1 (H) Champ B	1	Act 3 Terrorize Act Consumable Desecrated 	1																										0

@@ -3367,7 +3367,70 @@
                                             }
                                         }
                                     }
+                                },
+                                {
+                                    "type": "DesecratedLevel",
+                                    "name": "desecratedzones_desecrated_zones_0_manual_zones_0_zones_0_levels_22",
+                                    "level_id": 4,
+                                    "zone_data_id": "Act1-Tristram",
+                                    "waypoint_level_id": 4,
+                                    "zone_completion_weight": 1.0,
+                                    "difficulties": {
+                                        "rotw": {
+                                            "hell": {
+                                                "type": "DesecratedDifficultyConfig",                                        
+                                                "bound_incl_min": 70,
+                                                "bound_incl_max": 123,
+                                                "boost_level": 18,
+                                                "boost_experience_percent": 25,
+                                                "chance_to_gain_herald_token": 10.0,
+                                                "chance_for_token_to_convert_to_herald": 5.0
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "DesecratedLevel",
+                                    "name": "desecratedzones_desecrated_zones_0_manual_zones_0_zones_0_levels_23",
+                                    "level_id": 38,
+                                    "zone_data_id": "Act1-Tristram",
+                                    "zone_completion_weight": 1.0,
+                                    "difficulties": {
+                                        "rotw": {
+                                            "hell": {
+                                                "type": "DesecratedDifficultyConfig",                                        
+                                                "bound_incl_min": 70,
+                                                "bound_incl_max": 123,
+                                                "boost_level": 18,
+                                                "boost_experience_percent": 25,
+                                                "chance_to_gain_herald_token": 10.0,
+                                                "chance_for_token_to_convert_to_herald": 5.0
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "type": "DesecratedLevel",
+                                    "name": "desecratedzones_desecrated_zones_0_zones_6_levels_0",
+                                    "level_id": 39,
+                                    "waypoint_level_id": 1,
+                                    "zone_data_id": "Act1-MooMooFarm",
+                                    "zone_completion_weight": 1.0,
+                                    "difficulties": {
+                                        "rotw": {
+                                            "hell": {
+                                                "type": "DesecratedDifficultyConfig",                                        
+                                                "bound_incl_min": 70,
+                                                "bound_incl_max": 106,
+                                                "boost_level": 7,
+                                                "boost_experience_percent": 25,
+                                                "chance_to_gain_herald_token": 25.0,
+                                                "chance_for_token_to_convert_to_herald": 5.0                                
+                                            }
+                                        }
+                                    }                                    
                                 }
+                                
                             ]
                         }
                     ]
