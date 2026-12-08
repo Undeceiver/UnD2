@@ -1210,7 +1210,7 @@ Scroll of knowledge + Unique item -> 2 sockets	1				100					2	weap,uni	0sc						
 Scroll of knowledge + Unique item -> 2 sockets	1				100					2	armo,uni	0sc						useitem				addxp			5	5	sock			2	2																																																																										0
 Scroll of knowledge + Set item -> 2 sockets	1				100					2	weap,set	0sc						useitem				addxp			5	5	sock			2	2																																																																										0
 Scroll of knowledge + Set item -> 2 sockets	1				100					2	armo,set	0sc						useitem				addxp			5	5	sock			2	2																																																																										0
-Standard of heroes -> 1 top jewelry, 1 set ring, 1 random jewelry	1				100					1	std							tjw	98																												ring,set	98																												jwry	98																												0
+Standard of heroes -> 1 top jewelry, 1 set ring, 1 random jewelry	0				100					1	std							tjw	98																												ring,set	98																												jwry	98																												0
 Raw Jewel -> Random piece of jewelry	1				100					1	tch							jwry	98																																																																																						0
 2 set amulets + torch -> Amazon augmented torch	1				100					3	cm2,uni	amu,set,qty=2						useitem			100	skill-rand		2	6	35	reanimate	10	638	10	10	reanimate	7	712	10	10	reanimate	5	573	5	5	reanimate	3	256	1	1																																																											0
 3 set rings + torch -> Amazon augmented torch	1				100					4	cm2,uni	ring,set,qty=3						useitem			100	skill-rand		2	6	35	reanimate	10	638	10	10	reanimate	7	712	10	10	reanimate	5	573	5	5	reanimate	3	256	1	1																																																											0
@@ -2197,7 +2197,7 @@ Unique weapon - 3UE Eld - Dexterity mutation	1				100					5	weap,uni	elx,qty=3	r
 12 set essences - Random jewelry and perfect gem	1				100					12	hrb,qty=12							jwry	98																												gem4																																																										0
 12 unique essences - 2 Random jewelry and perfect gem	1				100					12	elx,qty=12							jwry	98																												jwry	98																												gem4																													0
 Torch -> 2 set amulets, 1 top jewelry	1				100					1	Hellfire Torch							amu,set	98																												amu,set	98																												tjw	98																												0
-Herald stash -> Top jewelry, Rune, set amulet	1				100					1	bps							rune	98																												amu,set	98																												tjw	98																												0
+Herald stash -> 3 top jewelry	1				100					1	bps							tjw	98																												tjw	98																												tjw	98																												0
 Amazon's Resolve + Standard of heroes -> 3 herald stash	1				100				ama	2	std	Amazon's Resolve						bps																													bps																													bps																													0
 Barbarian's grudge + Standard of heroes -> 3 herald stash	1				100				bar	2	std	Barbarian's Grudge						bps																													bps																													bps																													0
 Paladin's Duty + Standard of heroes -> 3 herald stash	1				100				pal	2	std	Paladin's Duty						bps																													bps																													bps																													0
@@ -2206,4 +2206,4 @@ Sorceress's Expediency + Standard of heroes -> 3 herald stash	1				100				sor	2	
 Druid's Requital + Standard of heroes -> 3 herald stash	1				100				dru	2	std	Druid's Requital						bps																													bps																													bps																													0
 Assassin's Mark + Standard of heroes -> 3 herald stash	1				100				ass	2	std	Assassin's Mark						bps																													bps																													bps																													0
 Warlock's Bond + Standard of heroes -> 3 herald stash	1				100				war	2	std	Warlock's Bond						bps																													bps																													bps																													0
-Standard of heroes -> 2 pieces of jewelry	1				100					1	std							jwry	98																												jwry	98																												bps																													0
+Standard of heroes -> 2 pieces of jewelry	1				100					1	std							jwry	98																												jwry	98																																																									0
