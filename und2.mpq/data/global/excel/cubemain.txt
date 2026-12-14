@@ -2206,7 +2206,7 @@ Sorceress's Expediency + Standard of heroes -> 3 herald stash	1				100				sor	2	
 Druid's Requital + Standard of heroes -> 3 herald stash	1				100				dru	2	std	Druid's Requital						bps																													bps																													bps																													0
 Assassin's Mark + Standard of heroes -> 3 herald stash	1				100				ass	2	std	Assassin's Mark						bps																													bps																													bps																													0
 Warlock's Bond + Standard of heroes -> 3 herald stash	1				100				war	2	std	Warlock's Bond						bps																													bps																													bps																													0
-Standard of heroes -> 2 pieces of jewelry	1				100					1	std							jwry	98																												jwry	98																																																									0
+Standard of heroes -> 1 piece of jewelry	1				100					1	std							jwry	98																																																																																						0
 Unique armor - 3UE Flawless gem - Utility mutation	1				100					5	armo,uni	elx,qty=3	gem3					useitem				str			-15	-5	oskill	10	32	3	7	oskill	10	29	2	5	aura	10	115	10	15	gethit-skill	3	226	25	20																																																											0
 Unique armor - 3UE Organ - Heal mutation	1				100					5	armo,uni	elx,qty=3	torc					useitem				red-dmg%			-10	-5	aura	10	124	10	15	res-pois-len	10		75	75	hit-skill	10	82	25	10	hp%	3		100	100																																																											0
 Unique weapon - 3UE Hel - Persist mutation	1				100					5	weap,uni	elx,qty=3	r15					useitem				vit			-15	-5	ease	10		100	100	nofreeze	10		1	1	hit-skill	10	66	25	10	hit-skill	3	52	10	30																																																											0
@@ -2218,11 +2218,11 @@ Unique gloves, belt, boots - 3UE Diablos horn - Indestructible mutation	1				100
 Unique gloves, belt, boots - 3UE Diablos horn - Indestructible mutation	1				100					5	belt,uni	elx,qty=3	dhn					useitem				dex			-15	-5	indestruct	4		1	1																																																																										0
 Unique gloves, belt, boots - 3UE Diablos horn - Indestructible mutation	1				100					5	boot,uni	elx,qty=3	dhn					useitem				dex			-15	-5	indestruct	4		1	1																																																																										0
 Unique armor - 3UE Mephistos brain - Fade mutation	1				100					5	armo,uni	elx,qty=3	mbr					useitem				red-dmg%			-10	-5	oskill	4	267	30	50																																																																										0
-Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa1					useitem				enr			-15	-5	abs-all%	4		25	50																																																																										0
-Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa2					useitem				enr			-15	-5	abs-all%	4		25	50																																																																										0
-Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa3					useitem				enr			-15	-5	abs-all%	4		25	50																																																																										0
-Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa4					useitem				enr			-15	-5	abs-all%	4		25	50																																																																										0
-Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa5					useitem				enr			-15	-5	abs-all%	4		25	50																																																																										0
+Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa1					useitem				enr			-15	-5	abs-all%	4		15	30																																																																										0
+Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa2					useitem				enr			-15	-5	abs-all%	4		15	30																																																																										0
+Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa3					useitem				enr			-15	-5	abs-all%	4		15	30																																																																										0
+Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa4					useitem				enr			-15	-5	abs-all%	4		15	30																																																																										0
+Unique ring - 3UE Shard - Absorbs mutation	1				100					5	ring,uni	elx,qty=3	xa5					useitem				enr			-15	-5	abs-all%	4		15	30																																																																										0
 Unique amulet - 3UE Shard - Skills mutation	1				100					5	amu,uni	elx,qty=3	xa1					useitem				enr			-15	-5	allskills	4		3	7																																																																										0
 Unique amulet - 3UE Shard - Skills mutation	1				100					5	amu,uni	elx,qty=3	xa2					useitem				enr			-15	-5	allskills	4		3	7																																																																										0
 Unique amulet - 3UE Shard - Skills mutation	1				100					5	amu,uni	elx,qty=3	xa3					useitem				enr			-15	-5	allskills	4		3	7																																																																										0
@@ -2238,3 +2238,4 @@ Unique armor - 3UE Statue - Vitality mutation	1				100					5	armo,uni	elx,qty=3	
 Unique armor - 3UE Statue - Vitality mutation	1				100					5	armo,uni	elx,qty=3	ua3					useitem				red-dmg%			-10	-5	vit/lvl	4		40																																																																											0
 Unique armor - 3UE Statue - Vitality mutation	1				100					5	armo,uni	elx,qty=3	ua4					useitem				red-dmg%			-10	-5	vit/lvl	4		40																																																																											0
 Unique armor - 3UE Statue - Vitality mutation	1				100					5	armo,uni	elx,qty=3	ua5					useitem				red-dmg%			-10	-5	vit/lvl	4		40																																																																											0
+Pure Hellfire + Standard of heroes -> Small chance of small permanent bonuses	1				100					2	bpl	std						useitem				hp%	1		1	1	mana%	1		1	1	mag%	1		1	1	all-stats	1		1	1	addxp	1		1	1																																																											0

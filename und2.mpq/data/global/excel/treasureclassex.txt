@@ -685,7 +685,7 @@ Cloak of Abbadon TC			1						The Cloak of Abbadon	1																						"cond('
 Soul of Acheron TC			1						Soul of Acheron	1																						"cond('MonsterTestElite', herald)*(stat('heraldtier'.accr) >26) "			1			0
 Pure Hellfire TC			1						Pure Hellfire	1																									1			0
 Quest Charms TC			1						Amazon's Resolve	1	Barbarian's Grudge	1	Paladin's Duty	1	Necromancer's Fixation	1	Sorceress's Expediency	1	Druid's Requital	1	Assassin's Mark	1	Warlock's Bond	1											1			0
-Herald Ultra Uniques			1					5000	Soul of Acheron TC	1	Cloak of Abbadon TC	2	Damned Halo TC	5	Obsidian TC	10	Pure Hellfire TC	50	Quest Charms TC	50															1			0
+Herald Ultra Uniques			1					5000	Soul of Acheron TC	1	Cloak of Abbadon TC	2	Damned Halo TC	5	Obsidian TC	10	Pure Hellfire TC	80	Quest Charms TC	80															1			0
 Herald Tier Indicator 1			1					0	gcv	103	std	1																				(stat('heraldtier'.accr) < 2)						0
 Herald Tier Indicator 2			1					0	gcy	101	std	1																				(stat('heraldtier'.accr)>1) * (stat('heraldtier'.accr) < 3)						0
 Herald Tier Indicator 3			1					0	gcb	97	std	1																				(stat('heraldtier'.accr)>2) * (stat('heraldtier'.accr) < 4)						0
